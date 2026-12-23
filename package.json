@@ -11,16 +11,16 @@
   "scripts": {},
   "repository": {
     "type": "git",
-    "url": "https://github.com/cmodien/getMyOpenBitbucketPullRequests"
+    "url": "https://github.com/clintmod/getMyOpenBitbucketPullRequests"
   },
   "keywords": [
     "Bitbucket",
     "pullrequest"
   ],
-  "author": "Clint Modien",
+  "author": "clintmod",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/cmodien/getMyOpenBitbucketPullRequests/issues"
+    "url": "https://github.com/clintmod/getMyOpenBitbucketPullRequests/issues"
   },
-  "homepage": "https://github.com/cmodien/getMyOpenBitbucketPullRequests"
+  "homepage": "https://github.com/clintmod/getMyOpenBitbucketPullRequests"
 }
